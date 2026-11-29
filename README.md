@@ -41,11 +41,9 @@ python -m http.server 8000 --directory docs
 Everything between the markers below is rewritten on every run; the rest of this file is safe to edit.
 
 <!-- tables:start -->
-_Average % full by hour: Autumn 2026 (Mon–Thu combined), data through Nov 29, 2026, 6:00 AM ET. A blank cell has fewer than 5 readings. [See every area on the site](https://drink36.github.io/tOSU-rpac-tracker/)._
+_Average % full by hour: Autumn 2026 (Mon–Thu combined), data through Nov 29, 2026, 2:14 PM ET. A blank cell has fewer than 5 readings. [See every area on the site](https://drink36.github.io/tOSU-rpac-tracker/)._
 
 ### Class Pool (capacity 32)
-
-_Marked closed by RecSports at the last reading._
 
 | Hour | Mon–Thu | Fri | Sat | Sun |
 |---|---|---|---|---|
@@ -56,7 +54,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 16% | 8.1% |  |  |
 | 11 AM | 7.5% |  | 12% |  |
 | 12 PM | 12% |  |  |  |
-| 1 PM | 12% | 15% |  |  |
+| 1 PM | 12% | 15% |  | 19% |
 | 2 PM | 13% | 16% | 14% |  |
 | 3 PM | 15% | 15% |  | 11% |
 | 4 PM | 22% |  | 16% |  |
@@ -86,8 +84,6 @@ _Marked closed by RecSports at the last reading._
 
 ### Hot Tub (capacity 15)
 
-_Marked closed by RecSports at the last reading._
-
 | Hour | Mon–Thu | Fri | Sat | Sun |
 |---|---|---|---|---|
 | 6 AM | 1.3% |  |  |  |
@@ -97,7 +93,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 2.7% | 2.7% |  |  |
 | 11 AM | 7.3% |  | 6.7% |  |
 | 12 PM | 8.7% |  |  |  |
-| 1 PM | 10% | 11% |  | 9.3% |
+| 1 PM | 10% | 11% |  | 12% |
 | 2 PM | 11% | 9.3% | 15% |  |
 | 3 PM | 10% | 13% |  | 17% |
 | 4 PM | 22% |  | 17% |  |
@@ -109,8 +105,6 @@ _Marked closed by RecSports at the last reading._
 
 ### Lap Pool (capacity 24)
 
-_Marked closed by RecSports at the last reading._
-
 | Hour | Mon–Thu | Fri | Sat | Sun |
 |---|---|---|---|---|
 | 6 AM | 15% |  |  |  |
@@ -120,7 +114,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 21% | 14% |  |  |
 | 11 AM | 15% |  | 8.3% |  |
 | 12 PM | 14% |  |  |  |
-| 1 PM | 18% | 16% |  | 27% |
+| 1 PM | 18% | 16% |  | 26% |
 | 2 PM | 18% | 28% | 10% |  |
 | 3 PM | 19% | 21% |  | 26% |
 | 4 PM | 26% |  | 6.7% |  |
@@ -132,8 +126,6 @@ _Marked closed by RecSports at the last reading._
 
 ### Leisure Pool (capacity 40)
 
-_Marked closed by RecSports at the last reading._
-
 | Hour | Mon–Thu | Fri | Sat | Sun |
 |---|---|---|---|---|
 | 6 AM | 0.0% |  |  |  |
@@ -143,7 +135,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 0.0% | 0.0% |  |  |
 | 11 AM | 0.0% |  | 4.2% |  |
 | 12 PM | 0.0% |  |  |  |
-| 1 PM | 0.0% | 0.0% |  | 7.5% |
+| 1 PM | 0.0% | 0.0% |  | 12% |
 | 2 PM | 0.0% |  | 14% |  |
 | 3 PM | 0.0% | 0.0% |  | 17% |
 | 4 PM | 2.8% |  | 11% |  |
