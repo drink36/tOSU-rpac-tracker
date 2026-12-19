@@ -41,7 +41,7 @@ python -m http.server 8000 --directory docs
 Everything between the markers below is rewritten on every run; the rest of this file is safe to edit.
 
 <!-- tables:start -->
-_Average % full by hour: Autumn 2026 (Mon–Thu combined), data through Dec 19, 2026, 9:41 AM ET. A blank cell has fewer than 5 readings. [See every area on the site](https://drink36.github.io/tOSU-rpac-tracker/)._
+_Average % full by hour: Autumn 2026 (Mon–Thu combined), data through Dec 19, 2026, 1:53 PM ET. A blank cell has fewer than 5 readings. [See every area on the site](https://drink36.github.io/tOSU-rpac-tracker/)._
 
 ### Class Pool (capacity 32)
 
@@ -54,7 +54,7 @@ _Average % full by hour: Autumn 2026 (Mon–Thu combined), data through Dec 19, 
 | 10 AM | 16% | 8.1% |  |  |
 | 11 AM | 7.5% |  | 12% |  |
 | 12 PM | 12% |  |  |  |
-| 1 PM | 12% | 15% |  | 19% |
+| 1 PM | 12% | 15% | 12% | 19% |
 | 2 PM | 13% | 16% | 14% |  |
 | 3 PM | 15% | 15% |  | 11% |
 | 4 PM | 22% | 21% | 18% |  |
@@ -93,7 +93,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 2.7% | 2.7% |  |  |
 | 11 AM | 7.3% |  | 11% |  |
 | 12 PM | 8.7% |  |  |  |
-| 1 PM | 10% | 11% |  | 12% |
+| 1 PM | 10% | 11% | 12% | 12% |
 | 2 PM | 13% | 9.3% | 15% |  |
 | 3 PM | 10% | 13% |  | 17% |
 | 4 PM | 22% | 19% | 18% |  |
@@ -114,7 +114,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 21% | 14% |  |  |
 | 11 AM | 15% |  | 12% |  |
 | 12 PM | 14% |  |  |  |
-| 1 PM | 18% | 16% |  | 26% |
+| 1 PM | 18% | 16% | 10% | 26% |
 | 2 PM | 18% | 28% | 10% |  |
 | 3 PM | 19% | 21% |  | 29% |
 | 4 PM | 26% | 27% | 7.1% |  |
@@ -135,7 +135,7 @@ _Marked closed by RecSports at the last reading._
 | 10 AM | 0.0% | 0.0% |  |  |
 | 11 AM | 0.0% |  | 5.3% |  |
 | 12 PM | 0.0% |  |  |  |
-| 1 PM | 0.0% | 0.0% |  | 12% |
+| 1 PM | 0.0% | 0.0% | 10% | 12% |
 | 2 PM | 0.0% |  | 14% |  |
 | 3 PM | 0.0% | 0.0% |  | 20% |
 | 4 PM | 2.8% | 7.5% | 12% |  |
