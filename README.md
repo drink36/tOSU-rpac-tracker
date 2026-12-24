@@ -41,9 +41,11 @@ python -m http.server 8000 --directory docs
 Everything between the markers below is rewritten on every run; the rest of this file is safe to edit.
 
 <!-- tables:start -->
-_Average % full by hour: All data, data through Dec 23, 2026, 3:54 PM ET. A blank cell has fewer than 5 readings. [See every area on the site](https://drink36.github.io/tOSU-rpac-tracker/)._
+_Average % full by hour: All data, data through Dec 23, 2026, 8:13 PM ET. A blank cell has fewer than 5 readings. [See every area on the site](https://drink36.github.io/tOSU-rpac-tracker/)._
 
 ### Class Pool (capacity 32)
+
+_Marked closed by RecSports at the last reading._
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
@@ -81,6 +83,8 @@ _Marked closed by RecSports at the last reading._
 
 ### Hot Tub (capacity 15)
 
+_Marked closed by RecSports at the last reading._
+
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
 | 6 AM | 0.0% | 1.3% | 1.3% | 2.0% | 5.3% |  |  |
@@ -101,6 +105,8 @@ _Marked closed by RecSports at the last reading._
 | 9 PM | 27% | 25% |  | 40% |  |  | 28% |
 
 ### Lap Pool (capacity 24)
+
+_Marked closed by RecSports at the last reading._
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
